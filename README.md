@@ -1,6 +1,6 @@
 # Telegram Stars & Premium prices by country
 
-Open dataset of what **Telegram Stars** and **Telegram Premium** actually cost in the App Store of 36 countries,
+Open dataset of what **Telegram Stars** and **Telegram Premium** actually cost in the App Store of 45 countries,
 converted to US dollars, plus the official **Fragment** price list (USD and TON). Updated weekly. Last update: **2026-12-16**.
 
 Interactive calculator with today's rates: **[Telegram Stars to USD](https://cryptodcacalc.com/telegram-stars-to-usd/)** ·
@@ -18,24 +18,24 @@ Interactive calculator with today's rates: **[Telegram Stars to USD](https://cry
 
 | # | country | ≈ USD per 1,000 Stars | note |
 |---|---|---|---|
-| 1 | Turkey | $19.50 |  |
-| 2 | Philippines | $19.95 |  |
-| 3 | United States | $19.99 |  |
+| 1 | Turkey | $19.48 |  |
+| 2 | United States | $19.99 |  |
+| 3 | Philippines | $20.00 |  |
 | 4 | Indonesia | $20.34 |  |
 | 5 | Canada | $20.45 |  |
-| 6 | Myanmar | $20.99 |  |
-| 7 | Thailand | $21.11 |  |
-| 8 | United Arab Emirates | $21.24 |  |
-| 9 | Egypt | $21.56 |  |
-| 10 | Cambodia | $21.90 | from the 100-Star pack |
+| 6 | Switzerland | $20.62 |  |
+| 7 | Myanmar | $20.99 |  |
+| 8 | Thailand | $21.17 |  |
+| 9 | United Arab Emirates | $21.24 |  |
+| 10 | Egypt | $21.57 |  |
 
 Most expensive:
 
 | country | ≈ USD per 1,000 Stars |
 |---|---|
-| Colombia | $30.31 |
-| Nigeria | $25.23 |
-| Russia | $25.10 |
+| Colombia | $30.08 |
+| Peru | $25.80 |
+| Nigeria | $25.24 |
 
 For comparison: 1,000 Stars cost **$15.00** on Fragment (paid in TON) and **$19.99** in the US App Store.
 Regional prices differ a lot because Apple sets them per country; the price depends on the country of your Apple ID,
@@ -46,7 +46,7 @@ see [how much Telegram Stars are worth](https://cryptodcacalc.com/telegram-stars
 
 - App Store: public pages `apps.apple.com/<country>/app/telegram-messenger/id686449807` — the "In-App Purchases" list.
   Apple shows only the top purchases per country, so some packs are missing.
-- Exchange rates: [open.er-api.com](https://open.er-api.com) daily rates (Tue, 15 Dec 2026).
+- Exchange rates: [open.er-api.com](https://open.er-api.com) daily rates (Wed, 16 Dec 2026).
 - Fragment: public page [fragment.com/stars/buy](https://fragment.com/stars/buy).
 - Prices include local taxes as shown by Apple. Numbers are informational, not financial advice.
 
