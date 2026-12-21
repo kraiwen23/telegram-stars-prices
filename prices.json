@@ -1,9 +1,9 @@
 {
- "date": "2026-12-16",
- "fx_source": "open.er-api.com Wed, 16 Dec 2026 00:02:31 +0000",
+ "date": "2026-12-21",
+ "fx_source": "open.er-api.com Mon, 21 Dec 2026 00:02:31 +0000",
  "appstore": [
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AE",
    "country": "United Arab Emirates",
    "product": "100 Stars",
@@ -15,7 +15,7 @@
    "usd_per_1000_stars": 21.6
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AE",
    "country": "United Arab Emirates",
    "product": "150 Stars",
@@ -27,7 +27,7 @@
    "usd_per_1000_stars": 21.73
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AE",
    "country": "United Arab Emirates",
    "product": "250 Stars",
@@ -39,7 +39,7 @@
    "usd_per_1000_stars": 21.24
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AE",
    "country": "United Arab Emirates",
    "product": "500 Stars",
@@ -51,7 +51,7 @@
    "usd_per_1000_stars": 21.24
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AE",
    "country": "United Arab Emirates",
    "product": "1000 Stars",
@@ -63,7 +63,7 @@
    "usd_per_1000_stars": 21.24
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AE",
    "country": "United Arab Emirates",
    "product": "2500 Stars",
@@ -75,7 +75,7 @@
    "usd_per_1000_stars": 21.13
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AE",
    "country": "United Arab Emirates",
    "product": "Premium",
@@ -87,7 +87,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AE",
    "country": "United Arab Emirates",
    "product": "Premium Annual",
@@ -99,7 +99,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AR",
    "country": "Argentina",
    "product": "100 Stars",
@@ -111,7 +111,7 @@
    "usd_per_1000_stars": 24.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AR",
    "country": "Argentina",
    "product": "150 Stars",
@@ -123,7 +123,7 @@
    "usd_per_1000_stars": 24.6
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AR",
    "country": "Argentina",
    "product": "250 Stars",
@@ -135,7 +135,7 @@
    "usd_per_1000_stars": 24.36
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AR",
    "country": "Argentina",
    "product": "500 Stars",
@@ -147,7 +147,7 @@
    "usd_per_1000_stars": 24.98
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AR",
    "country": "Argentina",
    "product": "1000 Stars",
@@ -159,7 +159,7 @@
    "usd_per_1000_stars": 24.49
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AR",
    "country": "Argentina",
    "product": "Premium",
@@ -171,7 +171,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AR",
    "country": "Argentina",
    "product": "Premium Annual",
@@ -183,7 +183,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AR",
    "country": "Argentina",
    "product": "Premium (One Week)",
@@ -195,7 +195,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AT",
    "country": "Austria",
    "product": "100 Stars",
@@ -203,11 +203,11 @@
    "price_local": "2,19 €",
    "currency": "EUR",
    "price_local_num": 2.19,
-   "price_usd": 2.36,
-   "usd_per_1000_stars": 23.6
+   "price_usd": 2.34,
+   "usd_per_1000_stars": 23.4
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AT",
    "country": "Austria",
    "product": "250 Stars",
@@ -215,11 +215,11 @@
    "price_local": "5,39 €",
    "currency": "EUR",
    "price_local_num": 5.39,
-   "price_usd": 5.8,
-   "usd_per_1000_stars": 23.2
+   "price_usd": 5.76,
+   "usd_per_1000_stars": 23.04
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AT",
    "country": "Austria",
    "product": "500 Stars",
@@ -227,11 +227,11 @@
    "price_local": "10,90 €",
    "currency": "EUR",
    "price_local_num": 10.9,
-   "price_usd": 11.72,
-   "usd_per_1000_stars": 23.44
+   "price_usd": 11.64,
+   "usd_per_1000_stars": 23.28
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AT",
    "country": "Austria",
    "product": "1000 Stars",
@@ -239,11 +239,11 @@
    "price_local": "21,49 €",
    "currency": "EUR",
    "price_local_num": 21.49,
-   "price_usd": 23.11,
-   "usd_per_1000_stars": 23.11
+   "price_usd": 22.96,
+   "usd_per_1000_stars": 22.96
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AT",
    "country": "Austria",
    "product": "2500 Stars",
@@ -251,11 +251,11 @@
    "price_local": "53,90 €",
    "currency": "EUR",
    "price_local_num": 53.9,
-   "price_usd": 57.97,
-   "usd_per_1000_stars": 23.19
+   "price_usd": 57.58,
+   "usd_per_1000_stars": 23.03
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AT",
    "country": "Austria",
    "product": "Premium",
@@ -263,11 +263,11 @@
    "price_local": "5,49 €",
    "currency": "EUR",
    "price_local_num": 5.49,
-   "price_usd": 5.9,
+   "price_usd": 5.87,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AT",
    "country": "Austria",
    "product": "Premium Annual",
@@ -275,11 +275,11 @@
    "price_local": "39,99 €",
    "currency": "EUR",
    "price_local_num": 39.99,
-   "price_usd": 43.01,
+   "price_usd": 42.72,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AT",
    "country": "Austria",
    "product": "Premium (One Week)",
@@ -291,7 +291,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AU",
    "country": "Australia",
    "product": "100 Stars",
@@ -299,11 +299,11 @@
    "price_local": "$3.49",
    "currency": "AUD",
    "price_local_num": 3.49,
-   "price_usd": 2.25,
-   "usd_per_1000_stars": 22.5
+   "price_usd": 2.26,
+   "usd_per_1000_stars": 22.6
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AU",
    "country": "Australia",
    "product": "250 Stars",
@@ -311,11 +311,11 @@
    "price_local": "$8.79",
    "currency": "AUD",
    "price_local_num": 8.79,
-   "price_usd": 5.66,
-   "usd_per_1000_stars": 22.64
+   "price_usd": 5.68,
+   "usd_per_1000_stars": 22.72
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AU",
    "country": "Australia",
    "product": "500 Stars",
@@ -323,11 +323,11 @@
    "price_local": "$17.49",
    "currency": "AUD",
    "price_local_num": 17.49,
-   "price_usd": 11.26,
-   "usd_per_1000_stars": 22.52
+   "price_usd": 11.31,
+   "usd_per_1000_stars": 22.62
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AU",
    "country": "Australia",
    "product": "1000 Stars",
@@ -335,11 +335,11 @@
    "price_local": "$34.99",
    "currency": "AUD",
    "price_local_num": 34.99,
-   "price_usd": 22.52,
-   "usd_per_1000_stars": 22.52
+   "price_usd": 22.62,
+   "usd_per_1000_stars": 22.62
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AU",
    "country": "Australia",
    "product": "2500 Stars",
@@ -347,11 +347,11 @@
    "price_local": "$87.99",
    "currency": "AUD",
    "price_local_num": 87.99,
-   "price_usd": 56.64,
-   "usd_per_1000_stars": 22.66
+   "price_usd": 56.88,
+   "usd_per_1000_stars": 22.75
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AU",
    "country": "Australia",
    "product": "Premium",
@@ -359,11 +359,11 @@
    "price_local": "$7.49",
    "currency": "AUD",
    "price_local_num": 7.49,
-   "price_usd": 4.82,
+   "price_usd": 4.84,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "AU",
    "country": "Australia",
    "product": "Premium (One Week)",
@@ -371,11 +371,11 @@
    "price_local": "$1.99",
    "currency": "AUD",
    "price_local_num": 1.99,
-   "price_usd": 1.28,
+   "price_usd": 1.29,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BO",
    "country": "Bolivia",
    "product": "100 Stars",
@@ -387,7 +387,7 @@
    "usd_per_1000_stars": 22.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BO",
    "country": "Bolivia",
    "product": "150 Stars",
@@ -399,7 +399,7 @@
    "usd_per_1000_stars": 22.6
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BO",
    "country": "Bolivia",
    "product": "250 Stars",
@@ -411,7 +411,7 @@
    "usd_per_1000_stars": 22.76
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BO",
    "country": "Bolivia",
    "product": "500 Stars",
@@ -423,7 +423,7 @@
    "usd_per_1000_stars": 22.98
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BO",
    "country": "Bolivia",
    "product": "1000 Stars",
@@ -435,7 +435,19 @@
    "usd_per_1000_stars": 22.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
+   "country_code": "BO",
+   "country": "Bolivia",
+   "product": "2500 Stars",
+   "stars": 2500,
+   "price_local": "USD 56.99",
+   "currency": "USD",
+   "price_local_num": 56.99,
+   "price_usd": 56.99,
+   "usd_per_1000_stars": 22.8
+  },
+  {
+   "date": "2026-12-21",
    "country_code": "BO",
    "country": "Bolivia",
    "product": "Premium",
@@ -447,7 +459,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BO",
    "country": "Bolivia",
    "product": "Premium Annual",
@@ -459,7 +471,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BO",
    "country": "Bolivia",
    "product": "Premium (One Week)",
@@ -471,7 +483,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BR",
    "country": "Brazil",
    "product": "100 Stars",
@@ -479,11 +491,11 @@
    "price_local": "R$ 12,90",
    "currency": "BRL",
    "price_local_num": 12.9,
-   "price_usd": 2.23,
-   "usd_per_1000_stars": 22.3
+   "price_usd": 2.27,
+   "usd_per_1000_stars": 22.7
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BR",
    "country": "Brazil",
    "product": "150 Stars",
@@ -491,11 +503,11 @@
    "price_local": "R$ 18,99",
    "currency": "BRL",
    "price_local_num": 18.99,
-   "price_usd": 3.29,
-   "usd_per_1000_stars": 21.93
+   "price_usd": 3.35,
+   "usd_per_1000_stars": 22.33
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BR",
    "country": "Brazil",
    "product": "250 Stars",
@@ -503,11 +515,11 @@
    "price_local": "R$ 31,99",
    "currency": "BRL",
    "price_local_num": 31.99,
-   "price_usd": 5.53,
-   "usd_per_1000_stars": 22.12
+   "price_usd": 5.64,
+   "usd_per_1000_stars": 22.56
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BR",
    "country": "Brazil",
    "product": "500 Stars",
@@ -515,11 +527,11 @@
    "price_local": "R$ 64,90",
    "currency": "BRL",
    "price_local_num": 64.9,
-   "price_usd": 11.23,
-   "usd_per_1000_stars": 22.46
+   "price_usd": 11.43,
+   "usd_per_1000_stars": 22.86
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BR",
    "country": "Brazil",
    "product": "1000 Stars",
@@ -527,11 +539,11 @@
    "price_local": "R$ 127,90",
    "currency": "BRL",
    "price_local_num": 127.9,
-   "price_usd": 22.13,
-   "usd_per_1000_stars": 22.13
+   "price_usd": 22.53,
+   "usd_per_1000_stars": 22.53
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BR",
    "country": "Brazil",
    "product": "Premium",
@@ -539,11 +551,11 @@
    "price_local": "R$ 19,90",
    "currency": "BRL",
    "price_local_num": 19.9,
-   "price_usd": 3.44,
+   "price_usd": 3.51,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BR",
    "country": "Brazil",
    "product": "Premium Annual",
@@ -551,11 +563,11 @@
    "price_local": "R$ 149,90",
    "currency": "BRL",
    "price_local_num": 149.9,
-   "price_usd": 25.93,
+   "price_usd": 26.41,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BR",
    "country": "Brazil",
    "product": "Premium (One Week)",
@@ -563,11 +575,11 @@
    "price_local": "R$ 7,90",
    "currency": "BRL",
    "price_local_num": 7.9,
-   "price_usd": 1.37,
+   "price_usd": 1.39,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BY",
    "country": "Belarus",
    "product": "100 Stars",
@@ -579,7 +591,7 @@
    "usd_per_1000_stars": 23.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BY",
    "country": "Belarus",
    "product": "150 Stars",
@@ -591,7 +603,7 @@
    "usd_per_1000_stars": 24.6
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BY",
    "country": "Belarus",
    "product": "250 Stars",
@@ -603,7 +615,7 @@
    "usd_per_1000_stars": 24.36
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BY",
    "country": "Belarus",
    "product": "500 Stars",
@@ -615,7 +627,7 @@
    "usd_per_1000_stars": 23.98
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BY",
    "country": "Belarus",
    "product": "1000 Stars",
@@ -627,7 +639,7 @@
    "usd_per_1000_stars": 23.99
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BY",
    "country": "Belarus",
    "product": "Premium",
@@ -639,7 +651,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "BY",
    "country": "Belarus",
    "product": "Premium Annual",
@@ -651,7 +663,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CA",
    "country": "Canada",
    "product": "100 Stars",
@@ -663,7 +675,7 @@
    "usd_per_1000_stars": 20.7
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CA",
    "country": "Canada",
    "product": "150 Stars",
@@ -675,7 +687,7 @@
    "usd_per_1000_stars": 20.73
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CA",
    "country": "Canada",
    "product": "250 Stars",
@@ -683,11 +695,11 @@
    "price_local": "$7.39",
    "currency": "CAD",
    "price_local_num": 7.39,
-   "price_usd": 5.12,
-   "usd_per_1000_stars": 20.48
+   "price_usd": 5.13,
+   "usd_per_1000_stars": 20.52
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CA",
    "country": "Canada",
    "product": "500 Stars",
@@ -695,11 +707,11 @@
    "price_local": "$14.90",
    "currency": "CAD",
    "price_local_num": 14.9,
-   "price_usd": 10.33,
-   "usd_per_1000_stars": 20.66
+   "price_usd": 10.34,
+   "usd_per_1000_stars": 20.68
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CA",
    "country": "Canada",
    "product": "1000 Stars",
@@ -707,11 +719,11 @@
    "price_local": "$29.49",
    "currency": "CAD",
    "price_local_num": 29.49,
-   "price_usd": 20.45,
-   "usd_per_1000_stars": 20.45
+   "price_usd": 20.46,
+   "usd_per_1000_stars": 20.46
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CA",
    "country": "Canada",
    "product": "2500 Stars",
@@ -719,11 +731,11 @@
    "price_local": "$73.99",
    "currency": "CAD",
    "price_local_num": 73.99,
-   "price_usd": 51.3,
-   "usd_per_1000_stars": 20.52
+   "price_usd": 51.32,
+   "usd_per_1000_stars": 20.53
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CA",
    "country": "Canada",
    "product": "Premium",
@@ -735,7 +747,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CA",
    "country": "Canada",
    "product": "Premium (One Week)",
@@ -747,7 +759,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CH",
    "country": "Switzerland",
    "product": "100 Stars",
@@ -759,7 +771,7 @@
    "usd_per_1000_stars": 20.7
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CH",
    "country": "Switzerland",
    "product": "150 Stars",
@@ -771,7 +783,7 @@
    "usd_per_1000_stars": 20.73
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CH",
    "country": "Switzerland",
    "product": "250 Stars",
@@ -783,7 +795,7 @@
    "usd_per_1000_stars": 20.72
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CH",
    "country": "Switzerland",
    "product": "500 Stars",
@@ -795,7 +807,7 @@
    "usd_per_1000_stars": 20.5
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CH",
    "country": "Switzerland",
    "product": "1000 Stars",
@@ -803,11 +815,11 @@
    "price_local": "CHF 17.90",
    "currency": "CHF",
    "price_local_num": 17.9,
-   "price_usd": 20.62,
-   "usd_per_1000_stars": 20.62
+   "price_usd": 20.61,
+   "usd_per_1000_stars": 20.61
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CH",
    "country": "Switzerland",
    "product": "2500 Stars",
@@ -815,11 +827,11 @@
    "price_local": "CHF 44.50",
    "currency": "CHF",
    "price_local_num": 44.5,
-   "price_usd": 51.26,
+   "price_usd": 51.24,
    "usd_per_1000_stars": 20.5
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CH",
    "country": "Switzerland",
    "product": "Premium",
@@ -831,7 +843,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CH",
    "country": "Switzerland",
    "product": "Premium Annual",
@@ -839,11 +851,71 @@
    "price_local": "CHF 40.00",
    "currency": "CHF",
    "price_local_num": 40.0,
-   "price_usd": 46.08,
+   "price_usd": 46.06,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
+   "country_code": "CL",
+   "country": "Chile",
+   "product": "100 Stars",
+   "stars": 100,
+   "price_local": "$2.390",
+   "currency": "CLP",
+   "price_local_num": 2390.0,
+   "price_usd": 2.36,
+   "usd_per_1000_stars": 23.6
+  },
+  {
+   "date": "2026-12-21",
+   "country_code": "CL",
+   "country": "Chile",
+   "product": "150 Stars",
+   "stars": 150,
+   "price_local": "$3.500",
+   "currency": "CLP",
+   "price_local_num": 3500.0,
+   "price_usd": 3.45,
+   "usd_per_1000_stars": 23.0
+  },
+  {
+   "date": "2026-12-21",
+   "country_code": "CL",
+   "country": "Chile",
+   "product": "250 Stars",
+   "stars": 250,
+   "price_local": "$5.800",
+   "currency": "CLP",
+   "price_local_num": 5800.0,
+   "price_usd": 5.72,
+   "usd_per_1000_stars": 22.88
+  },
+  {
+   "date": "2026-12-21",
+   "country_code": "CL",
+   "country": "Chile",
+   "product": "500 Stars",
+   "stars": 500,
+   "price_local": "$11.690",
+   "currency": "CLP",
+   "price_local_num": 11690.0,
+   "price_usd": 11.52,
+   "usd_per_1000_stars": 23.04
+  },
+  {
+   "date": "2026-12-21",
+   "country_code": "CL",
+   "country": "Chile",
+   "product": "1000 Stars",
+   "stars": 1000,
+   "price_local": "$23.490",
+   "currency": "CLP",
+   "price_local_num": 23490.0,
+   "price_usd": 23.15,
+   "usd_per_1000_stars": 23.15
+  },
+  {
+   "date": "2026-12-21",
    "country_code": "CL",
    "country": "Chile",
    "product": "Premium",
@@ -851,11 +923,11 @@
    "price_local": "$3.200",
    "currency": "CLP",
    "price_local_num": 3200.0,
-   "price_usd": 3.1,
+   "price_usd": 3.15,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CL",
    "country": "Chile",
    "product": "Premium Annual",
@@ -863,11 +935,23 @@
    "price_local": "$23.900",
    "currency": "CLP",
    "price_local_num": 23900.0,
-   "price_usd": 23.17,
+   "price_usd": 23.55,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
+   "country_code": "CL",
+   "country": "Chile",
+   "product": "Premium (One Week)",
+   "stars": "",
+   "price_local": "$990",
+   "currency": "CLP",
+   "price_local_num": 990.0,
+   "price_usd": 0.98,
+   "usd_per_1000_stars": ""
+  },
+  {
+   "date": "2026-12-21",
    "country_code": "CO",
    "country": "Colombia",
    "product": "100 Stars",
@@ -875,11 +959,11 @@
    "price_local": "$ 10.500,00",
    "currency": "COP",
    "price_local_num": 10500.0,
-   "price_usd": 2.98,
-   "usd_per_1000_stars": 29.8
+   "price_usd": 3.04,
+   "usd_per_1000_stars": 30.4
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CO",
    "country": "Colombia",
    "product": "150 Stars",
@@ -887,11 +971,11 @@
    "price_local": "$ 15.900,00",
    "currency": "COP",
    "price_local_num": 15900.0,
-   "price_usd": 4.52,
-   "usd_per_1000_stars": 30.13
+   "price_usd": 4.6,
+   "usd_per_1000_stars": 30.67
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CO",
    "country": "Colombia",
    "product": "250 Stars",
@@ -899,11 +983,11 @@
    "price_local": "$ 26.000,00",
    "currency": "COP",
    "price_local_num": 26000.0,
-   "price_usd": 7.38,
-   "usd_per_1000_stars": 29.52
+   "price_usd": 7.52,
+   "usd_per_1000_stars": 30.08
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CO",
    "country": "Colombia",
    "product": "500 Stars",
@@ -911,11 +995,11 @@
    "price_local": "$ 52.500,00",
    "currency": "COP",
    "price_local_num": 52500.0,
-   "price_usd": 14.91,
-   "usd_per_1000_stars": 29.82
+   "price_usd": 15.18,
+   "usd_per_1000_stars": 30.36
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CO",
    "country": "Colombia",
    "product": "1000 Stars",
@@ -923,11 +1007,11 @@
    "price_local": "$ 105.900,00",
    "currency": "COP",
    "price_local_num": 105900.0,
-   "price_usd": 30.08,
-   "usd_per_1000_stars": 30.08
+   "price_usd": 30.62,
+   "usd_per_1000_stars": 30.62
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CO",
    "country": "Colombia",
    "product": "Premium",
@@ -935,11 +1019,11 @@
    "price_local": "$ 18.500,00",
    "currency": "COP",
    "price_local_num": 18500.0,
-   "price_usd": 5.25,
+   "price_usd": 5.35,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CO",
    "country": "Colombia",
    "product": "Premium Annual",
@@ -947,11 +1031,11 @@
    "price_local": "$ 136.900,00",
    "currency": "COP",
    "price_local_num": 136900.0,
-   "price_usd": 38.88,
+   "price_usd": 39.58,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "CO",
    "country": "Colombia",
    "product": "Premium (One Week)",
@@ -959,11 +1043,11 @@
    "price_local": "$ 4.900,00",
    "currency": "COP",
    "price_local_num": 4900.0,
-   "price_usd": 1.39,
+   "price_usd": 1.42,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "DE",
    "country": "Germany",
    "product": "100 Stars",
@@ -971,11 +1055,11 @@
    "price_local": "2,09 €",
    "currency": "EUR",
    "price_local_num": 2.09,
-   "price_usd": 2.25,
-   "usd_per_1000_stars": 22.5
+   "price_usd": 2.23,
+   "usd_per_1000_stars": 22.3
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "DE",
    "country": "Germany",
    "product": "150 Stars",
@@ -983,11 +1067,11 @@
    "price_local": "3,19 €",
    "currency": "EUR",
    "price_local_num": 3.19,
-   "price_usd": 3.43,
-   "usd_per_1000_stars": 22.87
+   "price_usd": 3.41,
+   "usd_per_1000_stars": 22.73
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "DE",
    "country": "Germany",
    "product": "250 Stars",
@@ -995,11 +1079,11 @@
    "price_local": "5,29 €",
    "currency": "EUR",
    "price_local_num": 5.29,
-   "price_usd": 5.69,
-   "usd_per_1000_stars": 22.76
+   "price_usd": 5.65,
+   "usd_per_1000_stars": 22.6
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "DE",
    "country": "Germany",
    "product": "500 Stars",
@@ -1007,11 +1091,11 @@
    "price_local": "10,90 €",
    "currency": "EUR",
    "price_local_num": 10.9,
-   "price_usd": 11.72,
-   "usd_per_1000_stars": 23.44
+   "price_usd": 11.64,
+   "usd_per_1000_stars": 23.28
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "DE",
    "country": "Germany",
    "product": "1000 Stars",
@@ -1019,11 +1103,11 @@
    "price_local": "20,99 €",
    "currency": "EUR",
    "price_local_num": 20.99,
-   "price_usd": 22.58,
-   "usd_per_1000_stars": 22.58
+   "price_usd": 22.42,
+   "usd_per_1000_stars": 22.42
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "DE",
    "country": "Germany",
    "product": "2500 Stars",
@@ -1031,11 +1115,11 @@
    "price_local": "52,99 €",
    "currency": "EUR",
    "price_local_num": 52.99,
-   "price_usd": 56.99,
-   "usd_per_1000_stars": 22.8
+   "price_usd": 56.61,
+   "usd_per_1000_stars": 22.64
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "DE",
    "country": "Germany",
    "product": "Premium",
@@ -1043,11 +1127,11 @@
    "price_local": "5,49 €",
    "currency": "EUR",
    "price_local_num": 5.49,
-   "price_usd": 5.9,
+   "price_usd": 5.87,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "DE",
    "country": "Germany",
    "product": "Premium (One Week)",
@@ -1059,7 +1143,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EC",
    "country": "Ecuador",
    "product": "100 Stars",
@@ -1071,7 +1155,7 @@
    "usd_per_1000_stars": 22.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EC",
    "country": "Ecuador",
    "product": "150 Stars",
@@ -1083,7 +1167,7 @@
    "usd_per_1000_stars": 22.6
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EC",
    "country": "Ecuador",
    "product": "250 Stars",
@@ -1095,7 +1179,7 @@
    "usd_per_1000_stars": 22.76
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EC",
    "country": "Ecuador",
    "product": "500 Stars",
@@ -1107,7 +1191,7 @@
    "usd_per_1000_stars": 22.98
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EC",
    "country": "Ecuador",
    "product": "1000 Stars",
@@ -1119,7 +1203,7 @@
    "usd_per_1000_stars": 22.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EC",
    "country": "Ecuador",
    "product": "Premium",
@@ -1131,7 +1215,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EC",
    "country": "Ecuador",
    "product": "Premium Annual",
@@ -1143,7 +1227,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EC",
    "country": "Ecuador",
    "product": "Premium (One Week)",
@@ -1155,7 +1239,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EG",
    "country": "Egypt",
    "product": "100 Stars",
@@ -1163,11 +1247,11 @@
    "price_local": "EGP 119.00",
    "currency": "EGP",
    "price_local_num": 119.0,
-   "price_usd": 2.19,
-   "usd_per_1000_stars": 21.9
+   "price_usd": 2.2,
+   "usd_per_1000_stars": 22.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EG",
    "country": "Egypt",
    "product": "150 Stars",
@@ -1175,11 +1259,11 @@
    "price_local": "EGP 179.00",
    "currency": "EGP",
    "price_local_num": 179.0,
-   "price_usd": 3.3,
-   "usd_per_1000_stars": 22.0
+   "price_usd": 3.31,
+   "usd_per_1000_stars": 22.07
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EG",
    "country": "Egypt",
    "product": "250 Stars",
@@ -1187,11 +1271,11 @@
    "price_local": "EGP 294.99",
    "currency": "EGP",
    "price_local_num": 294.99,
-   "price_usd": 5.44,
-   "usd_per_1000_stars": 21.76
+   "price_usd": 5.45,
+   "usd_per_1000_stars": 21.8
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EG",
    "country": "Egypt",
    "product": "500 Stars",
@@ -1199,11 +1283,11 @@
    "price_local": "EGP 589.00",
    "currency": "EGP",
    "price_local_num": 589.0,
-   "price_usd": 10.86,
-   "usd_per_1000_stars": 21.72
+   "price_usd": 10.89,
+   "usd_per_1000_stars": 21.78
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EG",
    "country": "Egypt",
    "product": "1000 Stars",
@@ -1211,11 +1295,11 @@
    "price_local": "EGP 1,169.99",
    "currency": "EGP",
    "price_local_num": 1169.99,
-   "price_usd": 21.57,
-   "usd_per_1000_stars": 21.57
+   "price_usd": 21.63,
+   "usd_per_1000_stars": 21.63
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EG",
    "country": "Egypt",
    "product": "2500 Stars",
@@ -1223,11 +1307,11 @@
    "price_local": "EGP 2,949.99",
    "currency": "EGP",
    "price_local_num": 2949.99,
-   "price_usd": 54.38,
-   "usd_per_1000_stars": 21.75
+   "price_usd": 54.54,
+   "usd_per_1000_stars": 21.82
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EG",
    "country": "Egypt",
    "product": "Premium",
@@ -1235,11 +1319,11 @@
    "price_local": "EGP 189.99",
    "currency": "EGP",
    "price_local_num": 189.99,
-   "price_usd": 3.5,
+   "price_usd": 3.51,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EG",
    "country": "Egypt",
    "product": "Premium Annual",
@@ -1247,11 +1331,11 @@
    "price_local": "EGP 1,399.99",
    "currency": "EGP",
    "price_local_num": 1399.99,
-   "price_usd": 25.81,
+   "price_usd": 25.88,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "EG",
    "country": "Egypt",
    "product": "Premium (One Week)",
@@ -1263,7 +1347,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ES",
    "country": "Spain",
    "product": "100 Stars",
@@ -1271,11 +1355,11 @@
    "price_local": "2,19 €",
    "currency": "EUR",
    "price_local_num": 2.19,
-   "price_usd": 2.36,
-   "usd_per_1000_stars": 23.6
+   "price_usd": 2.34,
+   "usd_per_1000_stars": 23.4
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ES",
    "country": "Spain",
    "product": "150 Stars",
@@ -1283,11 +1367,11 @@
    "price_local": "3,19 €",
    "currency": "EUR",
    "price_local_num": 3.19,
-   "price_usd": 3.43,
-   "usd_per_1000_stars": 22.87
+   "price_usd": 3.41,
+   "usd_per_1000_stars": 22.73
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ES",
    "country": "Spain",
    "product": "250 Stars",
@@ -1295,11 +1379,11 @@
    "price_local": "5,39 €",
    "currency": "EUR",
    "price_local_num": 5.39,
-   "price_usd": 5.8,
-   "usd_per_1000_stars": 23.2
+   "price_usd": 5.76,
+   "usd_per_1000_stars": 23.04
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ES",
    "country": "Spain",
    "product": "500 Stars",
@@ -1307,11 +1391,11 @@
    "price_local": "10,90 €",
    "currency": "EUR",
    "price_local_num": 10.9,
-   "price_usd": 11.72,
-   "usd_per_1000_stars": 23.44
+   "price_usd": 11.64,
+   "usd_per_1000_stars": 23.28
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ES",
    "country": "Spain",
    "product": "1000 Stars",
@@ -1319,11 +1403,11 @@
    "price_local": "21,49 €",
    "currency": "EUR",
    "price_local_num": 21.49,
-   "price_usd": 23.11,
-   "usd_per_1000_stars": 23.11
+   "price_usd": 22.96,
+   "usd_per_1000_stars": 22.96
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ES",
    "country": "Spain",
    "product": "Premium",
@@ -1331,11 +1415,11 @@
    "price_local": "4,49 €",
    "currency": "EUR",
    "price_local_num": 4.49,
-   "price_usd": 4.83,
+   "price_usd": 4.8,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ES",
    "country": "Spain",
    "product": "Premium Annual",
@@ -1343,11 +1427,11 @@
    "price_local": "33,99 €",
    "currency": "EUR",
    "price_local_num": 33.99,
-   "price_usd": 36.56,
+   "price_usd": 36.31,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ES",
    "country": "Spain",
    "product": "Premium (One Week)",
@@ -1359,7 +1443,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "FR",
    "country": "France",
    "product": "100 Stars",
@@ -1367,11 +1451,11 @@
    "price_local": "2,19 €",
    "currency": "EUR",
    "price_local_num": 2.19,
-   "price_usd": 2.36,
-   "usd_per_1000_stars": 23.6
+   "price_usd": 2.34,
+   "usd_per_1000_stars": 23.4
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "FR",
    "country": "France",
    "product": "150 Stars",
@@ -1379,11 +1463,11 @@
    "price_local": "3,19 €",
    "currency": "EUR",
    "price_local_num": 3.19,
-   "price_usd": 3.43,
-   "usd_per_1000_stars": 22.87
+   "price_usd": 3.41,
+   "usd_per_1000_stars": 22.73
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "FR",
    "country": "France",
    "product": "250 Stars",
@@ -1391,11 +1475,11 @@
    "price_local": "5,39 €",
    "currency": "EUR",
    "price_local_num": 5.39,
-   "price_usd": 5.8,
-   "usd_per_1000_stars": 23.2
+   "price_usd": 5.76,
+   "usd_per_1000_stars": 23.04
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "FR",
    "country": "France",
    "product": "500 Stars",
@@ -1403,11 +1487,11 @@
    "price_local": "10,90 €",
    "currency": "EUR",
    "price_local_num": 10.9,
-   "price_usd": 11.72,
-   "usd_per_1000_stars": 23.44
+   "price_usd": 11.64,
+   "usd_per_1000_stars": 23.28
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "FR",
    "country": "France",
    "product": "1000 Stars",
@@ -1415,11 +1499,11 @@
    "price_local": "21,49 €",
    "currency": "EUR",
    "price_local_num": 21.49,
-   "price_usd": 23.11,
-   "usd_per_1000_stars": 23.11
+   "price_usd": 22.96,
+   "usd_per_1000_stars": 22.96
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "FR",
    "country": "France",
    "product": "2500 Stars",
@@ -1427,11 +1511,11 @@
    "price_local": "53,90 €",
    "currency": "EUR",
    "price_local_num": 53.9,
-   "price_usd": 57.97,
-   "usd_per_1000_stars": 23.19
+   "price_usd": 57.58,
+   "usd_per_1000_stars": 23.03
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "FR",
    "country": "France",
    "product": "Premium",
@@ -1439,11 +1523,11 @@
    "price_local": "5,49 €",
    "currency": "EUR",
    "price_local_num": 5.49,
-   "price_usd": 5.9,
+   "price_usd": 5.87,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "FR",
    "country": "France",
    "product": "Premium Annual",
@@ -1451,11 +1535,11 @@
    "price_local": "39,99 €",
    "currency": "EUR",
    "price_local_num": 39.99,
-   "price_usd": 43.01,
+   "price_usd": 42.72,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "FR",
    "country": "France",
    "product": "Premium (One Week)",
@@ -1467,7 +1551,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GB",
    "country": "United Kingdom",
    "product": "100 Stars",
@@ -1475,11 +1559,11 @@
    "price_local": "£1.89",
    "currency": "GBP",
    "price_local_num": 1.89,
-   "price_usd": 2.43,
-   "usd_per_1000_stars": 24.3
+   "price_usd": 2.42,
+   "usd_per_1000_stars": 24.2
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GB",
    "country": "United Kingdom",
    "product": "150 Stars",
@@ -1487,11 +1571,11 @@
    "price_local": "£2.79",
    "currency": "GBP",
    "price_local_num": 2.79,
-   "price_usd": 3.58,
-   "usd_per_1000_stars": 23.87
+   "price_usd": 3.57,
+   "usd_per_1000_stars": 23.8
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GB",
    "country": "United Kingdom",
    "product": "250 Stars",
@@ -1499,11 +1583,11 @@
    "price_local": "£4.59",
    "currency": "GBP",
    "price_local_num": 4.59,
-   "price_usd": 5.89,
-   "usd_per_1000_stars": 23.56
+   "price_usd": 5.87,
+   "usd_per_1000_stars": 23.48
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GB",
    "country": "United Kingdom",
    "product": "500 Stars",
@@ -1511,11 +1595,11 @@
    "price_local": "£9.09",
    "currency": "GBP",
    "price_local_num": 9.09,
-   "price_usd": 11.67,
-   "usd_per_1000_stars": 23.34
+   "price_usd": 11.62,
+   "usd_per_1000_stars": 23.24
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GB",
    "country": "United Kingdom",
    "product": "1000 Stars",
@@ -1523,11 +1607,11 @@
    "price_local": "£18.49",
    "currency": "GBP",
    "price_local_num": 18.49,
-   "price_usd": 23.74,
-   "usd_per_1000_stars": 23.74
+   "price_usd": 23.63,
+   "usd_per_1000_stars": 23.63
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GB",
    "country": "United Kingdom",
    "product": "2500 Stars",
@@ -1535,11 +1619,11 @@
    "price_local": "£45.99",
    "currency": "GBP",
    "price_local_num": 45.99,
-   "price_usd": 59.05,
-   "usd_per_1000_stars": 23.62
+   "price_usd": 58.79,
+   "usd_per_1000_stars": 23.52
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GB",
    "country": "United Kingdom",
    "product": "Premium",
@@ -1547,11 +1631,11 @@
    "price_local": "£4.99",
    "currency": "GBP",
    "price_local_num": 4.99,
-   "price_usd": 6.41,
+   "price_usd": 6.38,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GB",
    "country": "United Kingdom",
    "product": "Premium Annual",
@@ -1559,11 +1643,11 @@
    "price_local": "£34.99",
    "currency": "GBP",
    "price_local_num": 34.99,
-   "price_usd": 44.92,
+   "price_usd": 44.73,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GB",
    "country": "United Kingdom",
    "product": "Premium (One Week)",
@@ -1575,7 +1659,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GH",
    "country": "Ghana",
    "product": "100 Stars",
@@ -1587,7 +1671,7 @@
    "usd_per_1000_stars": 22.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GH",
    "country": "Ghana",
    "product": "150 Stars",
@@ -1599,7 +1683,7 @@
    "usd_per_1000_stars": 22.6
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GH",
    "country": "Ghana",
    "product": "250 Stars",
@@ -1611,7 +1695,7 @@
    "usd_per_1000_stars": 22.76
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GH",
    "country": "Ghana",
    "product": "500 Stars",
@@ -1623,7 +1707,7 @@
    "usd_per_1000_stars": 22.98
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GH",
    "country": "Ghana",
    "product": "1000 Stars",
@@ -1635,7 +1719,7 @@
    "usd_per_1000_stars": 22.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GH",
    "country": "Ghana",
    "product": "Premium",
@@ -1647,7 +1731,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GH",
    "country": "Ghana",
    "product": "Premium Annual",
@@ -1659,7 +1743,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GH",
    "country": "Ghana",
    "product": "Premium (One Week)",
@@ -1671,7 +1755,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GT",
    "country": "Guatemala",
    "product": "100 Stars",
@@ -1683,7 +1767,7 @@
    "usd_per_1000_stars": 22.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GT",
    "country": "Guatemala",
    "product": "150 Stars",
@@ -1695,7 +1779,7 @@
    "usd_per_1000_stars": 22.6
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GT",
    "country": "Guatemala",
    "product": "250 Stars",
@@ -1707,7 +1791,7 @@
    "usd_per_1000_stars": 22.76
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GT",
    "country": "Guatemala",
    "product": "500 Stars",
@@ -1719,7 +1803,7 @@
    "usd_per_1000_stars": 22.98
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GT",
    "country": "Guatemala",
    "product": "1000 Stars",
@@ -1731,7 +1815,7 @@
    "usd_per_1000_stars": 22.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GT",
    "country": "Guatemala",
    "product": "Premium",
@@ -1743,7 +1827,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GT",
    "country": "Guatemala",
    "product": "Premium Annual",
@@ -1755,7 +1839,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "GT",
    "country": "Guatemala",
    "product": "Premium (One Week)",
@@ -1767,7 +1851,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ID",
    "country": "Indonesia",
    "product": "100 Stars",
@@ -1775,11 +1859,11 @@
    "price_local": "Rp 37.500",
    "currency": "IDR",
    "price_local_num": 37500.0,
-   "price_usd": 2.03,
-   "usd_per_1000_stars": 20.3
+   "price_usd": 2.04,
+   "usd_per_1000_stars": 20.4
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ID",
    "country": "Indonesia",
    "product": "150 Stars",
@@ -1791,7 +1875,7 @@
    "usd_per_1000_stars": 20.27
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ID",
    "country": "Indonesia",
    "product": "250 Stars",
@@ -1803,7 +1887,7 @@
    "usd_per_1000_stars": 20.4
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ID",
    "country": "Indonesia",
    "product": "500 Stars",
@@ -1815,7 +1899,7 @@
    "usd_per_1000_stars": 20.3
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ID",
    "country": "Indonesia",
    "product": "1000 Stars",
@@ -1823,11 +1907,11 @@
    "price_local": "Rp 375ribu",
    "currency": "IDR",
    "price_local_num": 375000.0,
-   "price_usd": 20.34,
-   "usd_per_1000_stars": 20.34
+   "price_usd": 20.35,
+   "usd_per_1000_stars": 20.35
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ID",
    "country": "Indonesia",
    "product": "Premium",
@@ -1839,7 +1923,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ID",
    "country": "Indonesia",
    "product": "Premium Annual",
@@ -1847,11 +1931,11 @@
    "price_local": "Rp 449ribu",
    "currency": "IDR",
    "price_local_num": 449000.0,
-   "price_usd": 24.36,
+   "price_usd": 24.37,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ID",
    "country": "Indonesia",
    "product": "Premium (One Week)",
@@ -1863,7 +1947,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "IN",
    "country": "India",
    "product": "100 Stars",
@@ -1871,11 +1955,11 @@
    "price_local": "₹ 205",
    "currency": "INR",
    "price_local_num": 205.0,
-   "price_usd": 2.23,
-   "usd_per_1000_stars": 22.3
+   "price_usd": 2.21,
+   "usd_per_1000_stars": 22.1
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "IN",
    "country": "India",
    "product": "150 Stars",
@@ -1883,11 +1967,11 @@
    "price_local": "₹ 305",
    "currency": "INR",
    "price_local_num": 305.0,
-   "price_usd": 3.31,
-   "usd_per_1000_stars": 22.07
+   "price_usd": 3.29,
+   "usd_per_1000_stars": 21.93
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "IN",
    "country": "India",
    "product": "250 Stars",
@@ -1895,11 +1979,11 @@
    "price_local": "₹ 509",
    "currency": "INR",
    "price_local_num": 509.0,
-   "price_usd": 5.53,
-   "usd_per_1000_stars": 22.12
+   "price_usd": 5.5,
+   "usd_per_1000_stars": 22.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "IN",
    "country": "India",
    "product": "500 Stars",
@@ -1907,11 +1991,11 @@
    "price_local": "₹ 1,019",
    "currency": "INR",
    "price_local_num": 1019.0,
-   "price_usd": 11.07,
-   "usd_per_1000_stars": 22.14
+   "price_usd": 11.01,
+   "usd_per_1000_stars": 22.02
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "IN",
    "country": "India",
    "product": "1000 Stars",
@@ -1919,11 +2003,11 @@
    "price_local": "₹ 2,049",
    "currency": "INR",
    "price_local_num": 2049.0,
-   "price_usd": 22.25,
-   "usd_per_1000_stars": 22.25
+   "price_usd": 22.13,
+   "usd_per_1000_stars": 22.13
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "IN",
    "country": "India",
    "product": "Premium",
@@ -1931,11 +2015,11 @@
    "price_local": "₹ 319",
    "currency": "INR",
    "price_local_num": 319.0,
-   "price_usd": 3.46,
+   "price_usd": 3.45,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "IN",
    "country": "India",
    "product": "Premium Annual",
@@ -1943,11 +2027,11 @@
    "price_local": "₹ 2,399",
    "currency": "INR",
    "price_local_num": 2399.0,
-   "price_usd": 26.05,
+   "price_usd": 25.91,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "IN",
    "country": "India",
    "product": "Premium (One Week)",
@@ -1955,11 +2039,11 @@
    "price_local": "₹ 99",
    "currency": "INR",
    "price_local_num": 99.0,
-   "price_usd": 1.08,
+   "price_usd": 1.07,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KE",
    "country": "Kenya",
    "product": "100 Stars",
@@ -1971,7 +2055,7 @@
    "usd_per_1000_stars": 23.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KE",
    "country": "Kenya",
    "product": "150 Stars",
@@ -1983,7 +2067,7 @@
    "usd_per_1000_stars": 23.27
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KE",
    "country": "Kenya",
    "product": "250 Stars",
@@ -1995,7 +2079,7 @@
    "usd_per_1000_stars": 23.56
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KE",
    "country": "Kenya",
    "product": "500 Stars",
@@ -2007,7 +2091,7 @@
    "usd_per_1000_stars": 23.8
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KE",
    "country": "Kenya",
    "product": "1000 Stars",
@@ -2019,7 +2103,19 @@
    "usd_per_1000_stars": 23.49
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
+   "country_code": "KE",
+   "country": "Kenya",
+   "product": "2500 Stars",
+   "stars": 2500,
+   "price_local": "USD 58.99",
+   "currency": "USD",
+   "price_local_num": 58.99,
+   "price_usd": 58.99,
+   "usd_per_1000_stars": 23.6
+  },
+  {
+   "date": "2026-12-21",
    "country_code": "KE",
    "country": "Kenya",
    "product": "Premium",
@@ -2031,7 +2127,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KE",
    "country": "Kenya",
    "product": "Premium Annual",
@@ -2043,7 +2139,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KE",
    "country": "Kenya",
    "product": "Premium (One Week)",
@@ -2055,7 +2151,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KH",
    "country": "Cambodia",
    "product": "100 Stars",
@@ -2067,7 +2163,7 @@
    "usd_per_1000_stars": 21.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KH",
    "country": "Cambodia",
    "product": "250 Stars",
@@ -2079,7 +2175,7 @@
    "usd_per_1000_stars": 22.36
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KH",
    "country": "Cambodia",
    "product": "500 Stars",
@@ -2091,7 +2187,7 @@
    "usd_per_1000_stars": 21.98
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KH",
    "country": "Cambodia",
    "product": "Premium",
@@ -2103,7 +2199,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KH",
    "country": "Cambodia",
    "product": "Premium Annual",
@@ -2115,7 +2211,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KH",
    "country": "Cambodia",
    "product": "Premium (One Week)",
@@ -2127,7 +2223,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KZ",
    "country": "Kazakhstan",
    "product": "100 Stars",
@@ -2135,11 +2231,11 @@
    "price_local": "1,190.00₸",
    "currency": "KZT",
    "price_local_num": 1190.0,
-   "price_usd": 2.55,
-   "usd_per_1000_stars": 25.5
+   "price_usd": 2.56,
+   "usd_per_1000_stars": 25.6
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KZ",
    "country": "Kazakhstan",
    "product": "150 Stars",
@@ -2147,11 +2243,11 @@
    "price_local": "1,750.00₸",
    "currency": "KZT",
    "price_local_num": 1750.0,
-   "price_usd": 3.74,
-   "usd_per_1000_stars": 24.93
+   "price_usd": 3.77,
+   "usd_per_1000_stars": 25.13
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KZ",
    "country": "Kazakhstan",
    "product": "250 Stars",
@@ -2159,11 +2255,11 @@
    "price_local": "2,900.00₸",
    "currency": "KZT",
    "price_local_num": 2900.0,
-   "price_usd": 6.2,
-   "usd_per_1000_stars": 24.8
+   "price_usd": 6.25,
+   "usd_per_1000_stars": 25.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KZ",
    "country": "Kazakhstan",
    "product": "500 Stars",
@@ -2171,11 +2267,11 @@
    "price_local": "5,890.00₸",
    "currency": "KZT",
    "price_local_num": 5890.0,
-   "price_usd": 12.6,
-   "usd_per_1000_stars": 25.2
+   "price_usd": 12.69,
+   "usd_per_1000_stars": 25.38
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KZ",
    "country": "Kazakhstan",
    "product": "1000 Stars",
@@ -2183,11 +2279,11 @@
    "price_local": "11,790.00₸",
    "currency": "KZT",
    "price_local_num": 11790.0,
-   "price_usd": 25.22,
-   "usd_per_1000_stars": 25.22
+   "price_usd": 25.39,
+   "usd_per_1000_stars": 25.39
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KZ",
    "country": "Kazakhstan",
    "product": "Premium",
@@ -2195,11 +2291,11 @@
    "price_local": "1,790.00₸",
    "currency": "KZT",
    "price_local_num": 1790.0,
-   "price_usd": 3.83,
+   "price_usd": 3.86,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KZ",
    "country": "Kazakhstan",
    "product": "Premium Annual",
@@ -2207,11 +2303,11 @@
    "price_local": "13,490.00₸",
    "currency": "KZT",
    "price_local_num": 13490.0,
-   "price_usd": 28.85,
+   "price_usd": 29.05,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "KZ",
    "country": "Kazakhstan",
    "product": "Premium (One Week)",
@@ -2223,7 +2319,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "LK",
    "country": "Sri Lanka",
    "product": "100 Stars",
@@ -2235,7 +2331,7 @@
    "usd_per_1000_stars": 21.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "LK",
    "country": "Sri Lanka",
    "product": "150 Stars",
@@ -2247,7 +2343,7 @@
    "usd_per_1000_stars": 21.93
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "LK",
    "country": "Sri Lanka",
    "product": "250 Stars",
@@ -2259,7 +2355,7 @@
    "usd_per_1000_stars": 21.96
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "LK",
    "country": "Sri Lanka",
    "product": "500 Stars",
@@ -2271,7 +2367,7 @@
    "usd_per_1000_stars": 21.8
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "LK",
    "country": "Sri Lanka",
    "product": "1000 Stars",
@@ -2283,7 +2379,7 @@
    "usd_per_1000_stars": 21.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "LK",
    "country": "Sri Lanka",
    "product": "Premium",
@@ -2295,7 +2391,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "LK",
    "country": "Sri Lanka",
    "product": "Premium Annual",
@@ -2307,7 +2403,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "LK",
    "country": "Sri Lanka",
    "product": "Premium (One Week)",
@@ -2319,7 +2415,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MM",
    "country": "Myanmar",
    "product": "100 Stars",
@@ -2331,7 +2427,7 @@
    "usd_per_1000_stars": 20.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MM",
    "country": "Myanmar",
    "product": "250 Stars",
@@ -2343,7 +2439,7 @@
    "usd_per_1000_stars": 21.16
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MM",
    "country": "Myanmar",
    "product": "500 Stars",
@@ -2355,7 +2451,7 @@
    "usd_per_1000_stars": 21.8
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MM",
    "country": "Myanmar",
    "product": "1000 Stars",
@@ -2367,7 +2463,7 @@
    "usd_per_1000_stars": 20.99
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MM",
    "country": "Myanmar",
    "product": "Premium",
@@ -2379,7 +2475,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MM",
    "country": "Myanmar",
    "product": "Premium Annual",
@@ -2391,7 +2487,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MM",
    "country": "Myanmar",
    "product": "Premium (One Week)",
@@ -2403,7 +2499,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MX",
    "country": "Mexico",
    "product": "100 Stars",
@@ -2411,11 +2507,11 @@
    "price_local": "$48.00",
    "currency": "MXN",
    "price_local_num": 48.0,
-   "price_usd": 2.42,
-   "usd_per_1000_stars": 24.2
+   "price_usd": 2.39,
+   "usd_per_1000_stars": 23.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MX",
    "country": "Mexico",
    "product": "150 Stars",
@@ -2423,11 +2519,11 @@
    "price_local": "$73.00",
    "currency": "MXN",
    "price_local_num": 73.0,
-   "price_usd": 3.67,
-   "usd_per_1000_stars": 24.47
+   "price_usd": 3.63,
+   "usd_per_1000_stars": 24.2
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MX",
    "country": "Mexico",
    "product": "250 Stars",
@@ -2435,11 +2531,11 @@
    "price_local": "$119.00",
    "currency": "MXN",
    "price_local_num": 119.0,
-   "price_usd": 5.99,
-   "usd_per_1000_stars": 23.96
+   "price_usd": 5.92,
+   "usd_per_1000_stars": 23.68
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MX",
    "country": "Mexico",
    "product": "500 Stars",
@@ -2447,11 +2543,11 @@
    "price_local": "$239.00",
    "currency": "MXN",
    "price_local_num": 239.0,
-   "price_usd": 12.03,
-   "usd_per_1000_stars": 24.06
+   "price_usd": 11.89,
+   "usd_per_1000_stars": 23.78
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MX",
    "country": "Mexico",
    "product": "1000 Stars",
@@ -2459,11 +2555,11 @@
    "price_local": "$479.00",
    "currency": "MXN",
    "price_local_num": 479.0,
-   "price_usd": 24.1,
-   "usd_per_1000_stars": 24.1
+   "price_usd": 23.84,
+   "usd_per_1000_stars": 23.84
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MX",
    "country": "Mexico",
    "product": "Premium",
@@ -2471,11 +2567,11 @@
    "price_local": "$74.00",
    "currency": "MXN",
    "price_local_num": 74.0,
-   "price_usd": 3.72,
+   "price_usd": 3.68,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MX",
    "country": "Mexico",
    "product": "Premium Annual",
@@ -2483,11 +2579,11 @@
    "price_local": "$559.00",
    "currency": "MXN",
    "price_local_num": 559.0,
-   "price_usd": 28.13,
+   "price_usd": 27.82,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MX",
    "country": "Mexico",
    "product": "Premium (One Week)",
@@ -2495,11 +2591,11 @@
    "price_local": "$29.00",
    "currency": "MXN",
    "price_local_num": 29.0,
-   "price_usd": 1.46,
+   "price_usd": 1.44,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MY",
    "country": "Malaysia",
    "product": "100 Stars",
@@ -2511,7 +2607,7 @@
    "usd_per_1000_stars": 23.7
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MY",
    "country": "Malaysia",
    "product": "150 Stars",
@@ -2519,11 +2615,11 @@
    "price_local": "RM14.50",
    "currency": "MYR",
    "price_local_num": 14.5,
-   "price_usd": 3.47,
-   "usd_per_1000_stars": 23.13
+   "price_usd": 3.46,
+   "usd_per_1000_stars": 23.07
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MY",
    "country": "Malaysia",
    "product": "250 Stars",
@@ -2531,11 +2627,11 @@
    "price_local": "RM23.99",
    "currency": "MYR",
    "price_local_num": 23.99,
-   "price_usd": 5.74,
-   "usd_per_1000_stars": 22.96
+   "price_usd": 5.73,
+   "usd_per_1000_stars": 22.92
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MY",
    "country": "Malaysia",
    "product": "500 Stars",
@@ -2543,11 +2639,11 @@
    "price_local": "RM47.99",
    "currency": "MYR",
    "price_local_num": 47.99,
-   "price_usd": 11.48,
-   "usd_per_1000_stars": 22.96
+   "price_usd": 11.46,
+   "usd_per_1000_stars": 22.92
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MY",
    "country": "Malaysia",
    "product": "1000 Stars",
@@ -2555,11 +2651,11 @@
    "price_local": "RM96.90",
    "currency": "MYR",
    "price_local_num": 96.9,
-   "price_usd": 23.18,
-   "usd_per_1000_stars": 23.18
+   "price_usd": 23.15,
+   "usd_per_1000_stars": 23.15
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MY",
    "country": "Malaysia",
    "product": "Premium",
@@ -2571,7 +2667,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MY",
    "country": "Malaysia",
    "product": "Premium Annual",
@@ -2579,11 +2675,11 @@
    "price_local": "RM127.90",
    "currency": "MYR",
    "price_local_num": 127.9,
-   "price_usd": 30.6,
+   "price_usd": 30.55,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "MY",
    "country": "Malaysia",
    "product": "Premium (One Week)",
@@ -2595,7 +2691,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NG",
    "country": "Nigeria",
    "product": "50 Stars",
@@ -2607,7 +2703,7 @@
    "usd_per_1000_stars": 25.2
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NG",
    "country": "Nigeria",
    "product": "100 Stars",
@@ -2615,11 +2711,11 @@
    "price_local": "₦ 3,500.00",
    "currency": "NGN",
    "price_local_num": 3500.0,
-   "price_usd": 2.52,
-   "usd_per_1000_stars": 25.2
+   "price_usd": 2.53,
+   "usd_per_1000_stars": 25.3
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NG",
    "country": "Nigeria",
    "product": "150 Stars",
@@ -2627,11 +2723,11 @@
    "price_local": "₦ 5,300.00",
    "currency": "NGN",
    "price_local_num": 5300.0,
-   "price_usd": 3.82,
-   "usd_per_1000_stars": 25.47
+   "price_usd": 3.83,
+   "usd_per_1000_stars": 25.53
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NG",
    "country": "Nigeria",
    "product": "250 Stars",
@@ -2639,11 +2735,11 @@
    "price_local": "₦ 8,800.00",
    "currency": "NGN",
    "price_local_num": 8800.0,
-   "price_usd": 6.35,
-   "usd_per_1000_stars": 25.4
+   "price_usd": 6.36,
+   "usd_per_1000_stars": 25.44
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NG",
    "country": "Nigeria",
    "product": "500 Stars",
@@ -2651,11 +2747,11 @@
    "price_local": "₦ 17,500.00",
    "currency": "NGN",
    "price_local_num": 17500.0,
-   "price_usd": 12.62,
-   "usd_per_1000_stars": 25.24
+   "price_usd": 12.64,
+   "usd_per_1000_stars": 25.28
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NG",
    "country": "Nigeria",
    "product": "1000 Stars",
@@ -2663,11 +2759,11 @@
    "price_local": "₦ 35,000.00",
    "currency": "NGN",
    "price_local_num": 35000.0,
-   "price_usd": 25.24,
-   "usd_per_1000_stars": 25.24
+   "price_usd": 25.28,
+   "usd_per_1000_stars": 25.28
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NG",
    "country": "Nigeria",
    "product": "Premium",
@@ -2675,11 +2771,11 @@
    "price_local": "₦ 4,950.00",
    "currency": "NGN",
    "price_local_num": 4950.0,
-   "price_usd": 3.57,
+   "price_usd": 3.58,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NG",
    "country": "Nigeria",
    "product": "Premium Annual",
@@ -2687,11 +2783,11 @@
    "price_local": "₦ 41,900.00",
    "currency": "NGN",
    "price_local_num": 41900.0,
-   "price_usd": 30.22,
+   "price_usd": 30.27,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NG",
    "country": "Nigeria",
    "product": "Premium (One Week)",
@@ -2703,7 +2799,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NP",
    "country": "Nepal",
    "product": "100 Stars",
@@ -2715,7 +2811,7 @@
    "usd_per_1000_stars": 22.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NP",
    "country": "Nepal",
    "product": "150 Stars",
@@ -2727,7 +2823,7 @@
    "usd_per_1000_stars": 22.6
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NP",
    "country": "Nepal",
    "product": "250 Stars",
@@ -2739,7 +2835,7 @@
    "usd_per_1000_stars": 22.76
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NP",
    "country": "Nepal",
    "product": "500 Stars",
@@ -2751,7 +2847,7 @@
    "usd_per_1000_stars": 22.98
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NP",
    "country": "Nepal",
    "product": "1000 Stars",
@@ -2763,7 +2859,7 @@
    "usd_per_1000_stars": 22.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NP",
    "country": "Nepal",
    "product": "Premium",
@@ -2775,7 +2871,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NP",
    "country": "Nepal",
    "product": "Premium Annual",
@@ -2787,7 +2883,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "NP",
    "country": "Nepal",
    "product": "Premium (One Week)",
@@ -2799,7 +2895,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PE",
    "country": "Peru",
    "product": "50 Stars",
@@ -2811,7 +2907,7 @@
    "usd_per_1000_stars": 25.8
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PE",
    "country": "Peru",
    "product": "Premium",
@@ -2823,7 +2919,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PE",
    "country": "Peru",
    "product": "Premium Annual",
@@ -2831,11 +2927,11 @@
    "price_local": "S/ 114.90",
    "currency": "PEN",
    "price_local_num": 114.9,
-   "price_usd": 33.03,
+   "price_usd": 33.04,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PE",
    "country": "Peru",
    "product": "Premium (One Week)",
@@ -2847,7 +2943,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PH",
    "country": "Philippines",
    "product": "100 Stars",
@@ -2855,11 +2951,11 @@
    "price_local": "₱ 129.00",
    "currency": "PHP",
    "price_local_num": 129.0,
-   "price_usd": 2.02,
-   "usd_per_1000_stars": 20.2
+   "price_usd": 2.01,
+   "usd_per_1000_stars": 20.1
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PH",
    "country": "Philippines",
    "product": "150 Stars",
@@ -2871,7 +2967,7 @@
    "usd_per_1000_stars": 19.67
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PH",
    "country": "Philippines",
    "product": "250 Stars",
@@ -2879,11 +2975,11 @@
    "price_local": "₱ 319.00",
    "currency": "PHP",
    "price_local_num": 319.0,
-   "price_usd": 4.98,
-   "usd_per_1000_stars": 19.92
+   "price_usd": 4.97,
+   "usd_per_1000_stars": 19.88
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PH",
    "country": "Philippines",
    "product": "500 Stars",
@@ -2891,11 +2987,11 @@
    "price_local": "₱ 639.00",
    "currency": "PHP",
    "price_local_num": 639.0,
-   "price_usd": 9.98,
-   "usd_per_1000_stars": 19.96
+   "price_usd": 9.96,
+   "usd_per_1000_stars": 19.92
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PH",
    "country": "Philippines",
    "product": "1000 Stars",
@@ -2903,11 +2999,11 @@
    "price_local": "₱ 1,280.00",
    "currency": "PHP",
    "price_local_num": 1280.0,
-   "price_usd": 20.0,
-   "usd_per_1000_stars": 20.0
+   "price_usd": 19.95,
+   "usd_per_1000_stars": 19.95
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PH",
    "country": "Philippines",
    "product": "2500 Stars",
@@ -2915,11 +3011,11 @@
    "price_local": "₱ 3,200.00",
    "currency": "PHP",
    "price_local_num": 3200.0,
-   "price_usd": 50.0,
-   "usd_per_1000_stars": 20.0
+   "price_usd": 49.88,
+   "usd_per_1000_stars": 19.95
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PH",
    "country": "Philippines",
    "product": "Premium",
@@ -2927,11 +3023,11 @@
    "price_local": "₱ 215.00",
    "currency": "PHP",
    "price_local_num": 215.0,
-   "price_usd": 3.36,
+   "price_usd": 3.35,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PH",
    "country": "Philippines",
    "product": "Premium Annual",
@@ -2939,11 +3035,11 @@
    "price_local": "₱ 1,590.00",
    "currency": "PHP",
    "price_local_num": 1590.0,
-   "price_usd": 24.84,
+   "price_usd": 24.78,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PH",
    "country": "Philippines",
    "product": "Premium (One Week)",
@@ -2955,7 +3051,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PK",
    "country": "Pakistan",
    "product": "100 Stars",
@@ -2963,11 +3059,11 @@
    "price_local": "Rs 660.00",
    "currency": "PKR",
    "price_local_num": 660.0,
-   "price_usd": 2.38,
-   "usd_per_1000_stars": 23.8
+   "price_usd": 2.39,
+   "usd_per_1000_stars": 23.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PK",
    "country": "Pakistan",
    "product": "150 Stars",
@@ -2979,7 +3075,7 @@
    "usd_per_1000_stars": 24.07
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PK",
    "country": "Pakistan",
    "product": "250 Stars",
@@ -2991,7 +3087,7 @@
    "usd_per_1000_stars": 24.56
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PK",
    "country": "Pakistan",
    "product": "500 Stars",
@@ -3003,7 +3099,7 @@
    "usd_per_1000_stars": 23.84
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PK",
    "country": "Pakistan",
    "product": "1000 Stars",
@@ -3011,11 +3107,11 @@
    "price_local": "Rs 6,599.00",
    "currency": "PKR",
    "price_local_num": 6599.0,
-   "price_usd": 23.84,
-   "usd_per_1000_stars": 23.84
+   "price_usd": 23.85,
+   "usd_per_1000_stars": 23.85
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PK",
    "country": "Pakistan",
    "product": "Premium",
@@ -3027,7 +3123,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PK",
    "country": "Pakistan",
    "product": "Premium Annual",
@@ -3035,11 +3131,11 @@
    "price_local": "Rs 7,900.00",
    "currency": "PKR",
    "price_local_num": 7900.0,
-   "price_usd": 28.54,
+   "price_usd": 28.55,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PK",
    "country": "Pakistan",
    "product": "Premium (One Week)",
@@ -3051,7 +3147,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PL",
    "country": "Poland",
    "product": "100 Stars",
@@ -3063,7 +3159,7 @@
    "usd_per_1000_stars": 22.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PL",
    "country": "Poland",
    "product": "150 Stars",
@@ -3075,7 +3171,7 @@
    "usd_per_1000_stars": 22.47
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PL",
    "country": "Poland",
    "product": "250 Stars",
@@ -3087,7 +3183,7 @@
    "usd_per_1000_stars": 22.64
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PL",
    "country": "Poland",
    "product": "500 Stars",
@@ -3095,11 +3191,11 @@
    "price_local": "46,99 zł",
    "currency": "PLN",
    "price_local_num": 46.99,
-   "price_usd": 11.33,
-   "usd_per_1000_stars": 22.66
+   "price_usd": 11.32,
+   "usd_per_1000_stars": 22.64
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PL",
    "country": "Poland",
    "product": "1000 Stars",
@@ -3107,11 +3203,11 @@
    "price_local": "93,99 zł",
    "currency": "PLN",
    "price_local_num": 93.99,
-   "price_usd": 22.66,
-   "usd_per_1000_stars": 22.66
+   "price_usd": 22.64,
+   "usd_per_1000_stars": 22.64
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PL",
    "country": "Poland",
    "product": "Premium",
@@ -3119,11 +3215,11 @@
    "price_local": "17,99 zł",
    "currency": "PLN",
    "price_local_num": 17.99,
-   "price_usd": 4.34,
+   "price_usd": 4.33,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PL",
    "country": "Poland",
    "product": "Premium Annual",
@@ -3131,11 +3227,11 @@
    "price_local": "149,99 zł",
    "currency": "PLN",
    "price_local_num": 149.99,
-   "price_usd": 36.15,
+   "price_usd": 36.13,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "PL",
    "country": "Poland",
    "product": "Premium (One Week)",
@@ -3147,7 +3243,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "RU",
    "country": "Russia",
    "product": "100 Stars",
@@ -3159,7 +3255,7 @@
    "usd_per_1000_stars": 25.2
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "RU",
    "country": "Russia",
    "product": "150 Stars",
@@ -3167,11 +3263,11 @@
    "price_local": "319,00 ₽",
    "currency": "RUB",
    "price_local_num": 319.0,
-   "price_usd": 3.85,
-   "usd_per_1000_stars": 25.67
+   "price_usd": 3.84,
+   "usd_per_1000_stars": 25.6
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "RU",
    "country": "Russia",
    "product": "250 Stars",
@@ -3179,11 +3275,11 @@
    "price_local": "529,00 ₽",
    "currency": "RUB",
    "price_local_num": 529.0,
-   "price_usd": 6.38,
-   "usd_per_1000_stars": 25.52
+   "price_usd": 6.37,
+   "usd_per_1000_stars": 25.48
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "RU",
    "country": "Russia",
    "product": "500 Stars",
@@ -3191,11 +3287,11 @@
    "price_local": "1 060,00 ₽",
    "currency": "RUB",
    "price_local_num": 1060.0,
-   "price_usd": 12.78,
-   "usd_per_1000_stars": 25.56
+   "price_usd": 12.77,
+   "usd_per_1000_stars": 25.54
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "RU",
    "country": "Russia",
    "product": "Premium",
@@ -3203,11 +3299,11 @@
    "price_local": "329,00 ₽",
    "currency": "RUB",
    "price_local_num": 329.0,
-   "price_usd": 3.97,
+   "price_usd": 3.96,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "RU",
    "country": "Russia",
    "product": "Premium Annual",
@@ -3215,11 +3311,11 @@
    "price_local": "2 390,00 ₽",
    "currency": "RUB",
    "price_local_num": 2390.0,
-   "price_usd": 28.82,
+   "price_usd": 28.8,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "SA",
    "country": "Saudi Arabia",
    "product": "100 Stars",
@@ -3231,7 +3327,7 @@
    "usd_per_1000_stars": 24.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "SA",
    "country": "Saudi Arabia",
    "product": "150 Stars",
@@ -3243,7 +3339,7 @@
    "usd_per_1000_stars": 23.07
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "SA",
    "country": "Saudi Arabia",
    "product": "250 Stars",
@@ -3255,7 +3351,7 @@
    "usd_per_1000_stars": 23.44
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "SA",
    "country": "Saudi Arabia",
    "product": "500 Stars",
@@ -3267,7 +3363,7 @@
    "usd_per_1000_stars": 23.2
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "SA",
    "country": "Saudi Arabia",
    "product": "1000 Stars",
@@ -3279,7 +3375,7 @@
    "usd_per_1000_stars": 23.2
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "SA",
    "country": "Saudi Arabia",
    "product": "2500 Stars",
@@ -3291,7 +3387,7 @@
    "usd_per_1000_stars": 23.36
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "SA",
    "country": "Saudi Arabia",
    "product": "Premium",
@@ -3303,7 +3399,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "SA",
    "country": "Saudi Arabia",
    "product": "Premium (One Week)",
@@ -3315,7 +3411,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TH",
    "country": "Thailand",
    "product": "100 Stars",
@@ -3323,11 +3419,11 @@
    "price_local": "฿75.00",
    "currency": "THB",
    "price_local_num": 75.0,
-   "price_usd": 2.21,
-   "usd_per_1000_stars": 22.1
+   "price_usd": 2.19,
+   "usd_per_1000_stars": 21.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TH",
    "country": "Thailand",
    "product": "150 Stars",
@@ -3335,11 +3431,11 @@
    "price_local": "฿109.00",
    "currency": "THB",
    "price_local_num": 109.0,
-   "price_usd": 3.21,
-   "usd_per_1000_stars": 21.4
+   "price_usd": 3.18,
+   "usd_per_1000_stars": 21.2
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TH",
    "country": "Thailand",
    "product": "250 Stars",
@@ -3347,11 +3443,11 @@
    "price_local": "฿179.00",
    "currency": "THB",
    "price_local_num": 179.0,
-   "price_usd": 5.27,
-   "usd_per_1000_stars": 21.08
+   "price_usd": 5.23,
+   "usd_per_1000_stars": 20.92
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TH",
    "country": "Thailand",
    "product": "500 Stars",
@@ -3359,11 +3455,11 @@
    "price_local": "฿359.00",
    "currency": "THB",
    "price_local_num": 359.0,
-   "price_usd": 10.57,
-   "usd_per_1000_stars": 21.14
+   "price_usd": 10.49,
+   "usd_per_1000_stars": 20.98
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TH",
    "country": "Thailand",
    "product": "1000 Stars",
@@ -3371,11 +3467,11 @@
    "price_local": "฿719.00",
    "currency": "THB",
    "price_local_num": 719.0,
-   "price_usd": 21.17,
-   "usd_per_1000_stars": 21.17
+   "price_usd": 21.0,
+   "usd_per_1000_stars": 21.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TH",
    "country": "Thailand",
    "product": "Premium",
@@ -3383,11 +3479,11 @@
    "price_local": "฿179.00",
    "currency": "THB",
    "price_local_num": 179.0,
-   "price_usd": 5.27,
+   "price_usd": 5.23,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TH",
    "country": "Thailand",
    "product": "Premium Annual",
@@ -3395,11 +3491,11 @@
    "price_local": "฿1,290.00",
    "currency": "THB",
    "price_local_num": 1290.0,
-   "price_usd": 37.98,
+   "price_usd": 37.68,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TH",
    "country": "Thailand",
    "product": "Premium (One Week)",
@@ -3407,11 +3503,11 @@
    "price_local": "฿49.00",
    "currency": "THB",
    "price_local_num": 49.0,
-   "price_usd": 1.44,
+   "price_usd": 1.43,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TR",
    "country": "Turkey",
    "product": "100 Stars",
@@ -3423,7 +3519,7 @@
    "usd_per_1000_stars": 19.5
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TR",
    "country": "Turkey",
    "product": "150 Stars",
@@ -3431,11 +3527,11 @@
    "price_local": "₺149,00",
    "currency": "TRY",
    "price_local_num": 149.0,
-   "price_usd": 2.91,
-   "usd_per_1000_stars": 19.4
+   "price_usd": 2.9,
+   "usd_per_1000_stars": 19.33
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TR",
    "country": "Turkey",
    "product": "250 Stars",
@@ -3443,11 +3539,11 @@
    "price_local": "₺249,00",
    "currency": "TRY",
    "price_local_num": 249.0,
-   "price_usd": 4.86,
-   "usd_per_1000_stars": 19.44
+   "price_usd": 4.85,
+   "usd_per_1000_stars": 19.4
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TR",
    "country": "Turkey",
    "product": "500 Stars",
@@ -3455,11 +3551,11 @@
    "price_local": "₺499,00",
    "currency": "TRY",
    "price_local_num": 499.0,
-   "price_usd": 9.73,
-   "usd_per_1000_stars": 19.46
+   "price_usd": 9.71,
+   "usd_per_1000_stars": 19.42
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TR",
    "country": "Turkey",
    "product": "1000 Stars",
@@ -3467,11 +3563,11 @@
    "price_local": "₺999,00",
    "currency": "TRY",
    "price_local_num": 999.0,
-   "price_usd": 19.48,
-   "usd_per_1000_stars": 19.48
+   "price_usd": 19.44,
+   "usd_per_1000_stars": 19.44
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TR",
    "country": "Turkey",
    "product": "Premium",
@@ -3479,11 +3575,11 @@
    "price_local": "₺189,99",
    "currency": "TRY",
    "price_local_num": 189.99,
-   "price_usd": 3.71,
+   "price_usd": 3.7,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TR",
    "country": "Turkey",
    "product": "Premium Annual",
@@ -3491,11 +3587,11 @@
    "price_local": "₺1.359,99",
    "currency": "TRY",
    "price_local_num": 1359.99,
-   "price_usd": 26.52,
+   "price_usd": 26.47,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TR",
    "country": "Turkey",
    "product": "Premium (One Week)",
@@ -3503,11 +3599,11 @@
    "price_local": "₺69,99",
    "currency": "TRY",
    "price_local_num": 69.99,
-   "price_usd": 1.37,
+   "price_usd": 1.36,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TZ",
    "country": "Tanzania",
    "product": "100 Stars",
@@ -3515,11 +3611,11 @@
    "price_local": "6,400.00 TZS",
    "currency": "TZS",
    "price_local_num": 6400.0,
-   "price_usd": 2.37,
-   "usd_per_1000_stars": 23.7
+   "price_usd": 2.32,
+   "usd_per_1000_stars": 23.2
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TZ",
    "country": "Tanzania",
    "product": "150 Stars",
@@ -3527,11 +3623,11 @@
    "price_local": "9,500.00 TZS",
    "currency": "TZS",
    "price_local_num": 9500.0,
-   "price_usd": 3.52,
-   "usd_per_1000_stars": 23.47
+   "price_usd": 3.44,
+   "usd_per_1000_stars": 22.93
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TZ",
    "country": "Tanzania",
    "product": "250 Stars",
@@ -3539,11 +3635,11 @@
    "price_local": "15,900.00 TZS",
    "currency": "TZS",
    "price_local_num": 15900.0,
-   "price_usd": 5.9,
-   "usd_per_1000_stars": 23.6
+   "price_usd": 5.76,
+   "usd_per_1000_stars": 23.04
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TZ",
    "country": "Tanzania",
    "product": "500 Stars",
@@ -3551,11 +3647,11 @@
    "price_local": "31,900.00 TZS",
    "currency": "TZS",
    "price_local_num": 31900.0,
-   "price_usd": 11.83,
-   "usd_per_1000_stars": 23.66
+   "price_usd": 11.55,
+   "usd_per_1000_stars": 23.1
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TZ",
    "country": "Tanzania",
    "product": "1000 Stars",
@@ -3563,11 +3659,11 @@
    "price_local": "63,900.00 TZS",
    "currency": "TZS",
    "price_local_num": 63900.0,
-   "price_usd": 23.71,
-   "usd_per_1000_stars": 23.71
+   "price_usd": 23.14,
+   "usd_per_1000_stars": 23.14
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TZ",
    "country": "Tanzania",
    "product": "2500 Stars",
@@ -3575,11 +3671,11 @@
    "price_local": "159,000.00 TZS",
    "currency": "TZS",
    "price_local_num": 159000.0,
-   "price_usd": 58.99,
-   "usd_per_1000_stars": 23.6
+   "price_usd": 57.57,
+   "usd_per_1000_stars": 23.03
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TZ",
    "country": "Tanzania",
    "product": "Premium",
@@ -3587,11 +3683,11 @@
    "price_local": "11,500.00 TZS",
    "currency": "TZS",
    "price_local_num": 11500.0,
-   "price_usd": 4.27,
+   "price_usd": 4.16,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TZ",
    "country": "Tanzania",
    "product": "Premium Annual",
@@ -3599,11 +3695,11 @@
    "price_local": "79,900.00 TZS",
    "currency": "TZS",
    "price_local_num": 79900.0,
-   "price_usd": 29.64,
+   "price_usd": 28.93,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "TZ",
    "country": "Tanzania",
    "product": "Premium (One Week)",
@@ -3611,11 +3707,11 @@
    "price_local": "3,900.00 TZS",
    "currency": "TZS",
    "price_local_num": 3900.0,
-   "price_usd": 1.45,
+   "price_usd": 1.41,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UA",
    "country": "Ukraine",
    "product": "100 Stars",
@@ -3627,7 +3723,7 @@
    "usd_per_1000_stars": 23.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UA",
    "country": "Ukraine",
    "product": "150 Stars",
@@ -3639,7 +3735,7 @@
    "usd_per_1000_stars": 24.6
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UA",
    "country": "Ukraine",
    "product": "250 Stars",
@@ -3651,7 +3747,7 @@
    "usd_per_1000_stars": 24.36
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UA",
    "country": "Ukraine",
    "product": "500 Stars",
@@ -3663,7 +3759,7 @@
    "usd_per_1000_stars": 23.98
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UA",
    "country": "Ukraine",
    "product": "1000 Stars",
@@ -3675,7 +3771,7 @@
    "usd_per_1000_stars": 23.99
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UA",
    "country": "Ukraine",
    "product": "Premium",
@@ -3687,7 +3783,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UA",
    "country": "Ukraine",
    "product": "Premium Annual",
@@ -3699,7 +3795,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UA",
    "country": "Ukraine",
    "product": "Premium (One Week)",
@@ -3711,7 +3807,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "US",
    "country": "United States",
    "product": "100 Stars",
@@ -3723,7 +3819,7 @@
    "usd_per_1000_stars": 19.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "US",
    "country": "United States",
    "product": "250 Stars",
@@ -3735,7 +3831,7 @@
    "usd_per_1000_stars": 20.36
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "US",
    "country": "United States",
    "product": "500 Stars",
@@ -3747,7 +3843,7 @@
    "usd_per_1000_stars": 19.98
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "US",
    "country": "United States",
    "product": "1000 Stars",
@@ -3759,7 +3855,7 @@
    "usd_per_1000_stars": 19.99
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "US",
    "country": "United States",
    "product": "2500 Stars",
@@ -3771,7 +3867,7 @@
    "usd_per_1000_stars": 20.36
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "US",
    "country": "United States",
    "product": "Premium",
@@ -3783,7 +3879,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "US",
    "country": "United States",
    "product": "Premium Annual",
@@ -3795,7 +3891,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "US",
    "country": "United States",
    "product": "Premium (One Week)",
@@ -3807,7 +3903,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UZ",
    "country": "Uzbekistan",
    "product": "100 Stars",
@@ -3819,7 +3915,7 @@
    "usd_per_1000_stars": 22.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UZ",
    "country": "Uzbekistan",
    "product": "250 Stars",
@@ -3831,7 +3927,7 @@
    "usd_per_1000_stars": 23.16
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UZ",
    "country": "Uzbekistan",
    "product": "500 Stars",
@@ -3843,7 +3939,7 @@
    "usd_per_1000_stars": 23.8
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UZ",
    "country": "Uzbekistan",
    "product": "1000 Stars",
@@ -3855,7 +3951,7 @@
    "usd_per_1000_stars": 22.99
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UZ",
    "country": "Uzbekistan",
    "product": "2500 Stars",
@@ -3867,7 +3963,7 @@
    "usd_per_1000_stars": 23.2
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UZ",
    "country": "Uzbekistan",
    "product": "Premium",
@@ -3879,7 +3975,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UZ",
    "country": "Uzbekistan",
    "product": "Premium Annual",
@@ -3891,7 +3987,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "UZ",
    "country": "Uzbekistan",
    "product": "Premium (One Week)",
@@ -3903,7 +3999,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "VE",
    "country": "Venezuela",
    "product": "100 Stars",
@@ -3915,7 +4011,7 @@
    "usd_per_1000_stars": 23.9
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "VE",
    "country": "Venezuela",
    "product": "150 Stars",
@@ -3927,7 +4023,7 @@
    "usd_per_1000_stars": 23.27
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "VE",
    "country": "Venezuela",
    "product": "250 Stars",
@@ -3939,7 +4035,7 @@
    "usd_per_1000_stars": 23.56
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "VE",
    "country": "Venezuela",
    "product": "500 Stars",
@@ -3951,7 +4047,7 @@
    "usd_per_1000_stars": 23.8
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "VE",
    "country": "Venezuela",
    "product": "1000 Stars",
@@ -3963,7 +4059,7 @@
    "usd_per_1000_stars": 23.49
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "VE",
    "country": "Venezuela",
    "product": "2500 Stars",
@@ -3975,7 +4071,7 @@
    "usd_per_1000_stars": 23.6
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "VE",
    "country": "Venezuela",
    "product": "Premium",
@@ -3987,7 +4083,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "VE",
    "country": "Venezuela",
    "product": "Premium Annual",
@@ -3999,7 +4095,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "VE",
    "country": "Venezuela",
    "product": "Premium (One Week)",
@@ -4011,7 +4107,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "VN",
    "country": "Vietnam",
    "product": "50 Stars",
@@ -4023,7 +4119,7 @@
    "usd_per_1000_stars": 22.2
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "VN",
    "country": "Vietnam",
    "product": "Premium",
@@ -4035,7 +4131,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "VN",
    "country": "Vietnam",
    "product": "Premium Annual",
@@ -4043,11 +4139,11 @@
    "price_local": "699.000đ",
    "currency": "VND",
    "price_local_num": 699000.0,
-   "price_usd": 26.85,
+   "price_usd": 26.83,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "VN",
    "country": "Vietnam",
    "product": "Premium (One Week)",
@@ -4059,7 +4155,7 @@
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ZA",
    "country": "South Africa",
    "product": "100 Stars",
@@ -4067,11 +4163,11 @@
    "price_local": "R43.99",
    "currency": "ZAR",
    "price_local_num": 43.99,
-   "price_usd": 2.5,
-   "usd_per_1000_stars": 25.0
+   "price_usd": 2.48,
+   "usd_per_1000_stars": 24.8
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ZA",
    "country": "South Africa",
    "product": "150 Stars",
@@ -4079,11 +4175,11 @@
    "price_local": "R65.99",
    "currency": "ZAR",
    "price_local_num": 65.99,
-   "price_usd": 3.74,
-   "usd_per_1000_stars": 24.93
+   "price_usd": 3.72,
+   "usd_per_1000_stars": 24.8
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ZA",
    "country": "South Africa",
    "product": "250 Stars",
@@ -4091,11 +4187,11 @@
    "price_local": "R109.00",
    "currency": "ZAR",
    "price_local_num": 109.0,
-   "price_usd": 6.19,
-   "usd_per_1000_stars": 24.76
+   "price_usd": 6.14,
+   "usd_per_1000_stars": 24.56
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ZA",
    "country": "South Africa",
    "product": "500 Stars",
@@ -4103,11 +4199,11 @@
    "price_local": "R219.00",
    "currency": "ZAR",
    "price_local_num": 219.0,
-   "price_usd": 12.43,
-   "usd_per_1000_stars": 24.86
+   "price_usd": 12.34,
+   "usd_per_1000_stars": 24.68
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ZA",
    "country": "South Africa",
    "product": "1000 Stars",
@@ -4115,11 +4211,11 @@
    "price_local": "R439.00",
    "currency": "ZAR",
    "price_local_num": 439.0,
-   "price_usd": 24.91,
-   "usd_per_1000_stars": 24.91
+   "price_usd": 24.74,
+   "usd_per_1000_stars": 24.74
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ZA",
    "country": "South Africa",
    "product": "2500 Stars",
@@ -4127,11 +4223,11 @@
    "price_local": "R1,099.00",
    "currency": "ZAR",
    "price_local_num": 1099.0,
-   "price_usd": 62.37,
-   "usd_per_1000_stars": 24.95
+   "price_usd": 61.93,
+   "usd_per_1000_stars": 24.77
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ZA",
    "country": "South Africa",
    "product": "Premium",
@@ -4139,11 +4235,11 @@
    "price_local": "R89.99",
    "currency": "ZAR",
    "price_local_num": 89.99,
-   "price_usd": 5.11,
+   "price_usd": 5.07,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ZA",
    "country": "South Africa",
    "product": "Premium Annual",
@@ -4151,11 +4247,11 @@
    "price_local": "R699.99",
    "currency": "ZAR",
    "price_local_num": 699.99,
-   "price_usd": 39.72,
+   "price_usd": 39.45,
    "usd_per_1000_stars": ""
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "country_code": "ZA",
    "country": "South Africa",
    "product": "Premium (One Week)",
@@ -4169,157 +4265,157 @@
  ],
  "fragment": [
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 50,
    "price_usd": 0.75,
-   "price_ton": 1.0651,
+   "price_ton": 0.9907,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 75,
-   "price_usd": 1.12,
-   "price_ton": 1.5977,
-   "usd_per_1000_stars": 14.93
+   "price_usd": 1.13,
+   "price_ton": 1.4861,
+   "usd_per_1000_stars": 15.07
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 100,
    "price_usd": 1.5,
-   "price_ton": 2.1303,
+   "price_ton": 1.9815,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 150,
    "price_usd": 2.25,
-   "price_ton": 3.1954,
+   "price_ton": 2.9723,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 250,
    "price_usd": 3.75,
-   "price_ton": 5.3258,
+   "price_ton": 4.9538,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 350,
    "price_usd": 5.25,
-   "price_ton": 7.4561,
+   "price_ton": 6.9354,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 500,
    "price_usd": 7.5,
-   "price_ton": 10.65,
+   "price_ton": 9.9077,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 750,
    "price_usd": 11.25,
-   "price_ton": 15.98,
+   "price_ton": 14.86,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 1000,
    "price_usd": 15.0,
-   "price_ton": 21.3,
+   "price_ton": 19.82,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 1500,
    "price_usd": 22.5,
-   "price_ton": 31.95,
+   "price_ton": 29.72,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 2500,
    "price_usd": 37.5,
-   "price_ton": 53.26,
+   "price_ton": 49.54,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 5000,
    "price_usd": 75.0,
-   "price_ton": 106.52,
+   "price_ton": 99.08,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 10000,
    "price_usd": 150.0,
-   "price_ton": 213.03,
+   "price_ton": 198.16,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 25000,
    "price_usd": 375.0,
-   "price_ton": 532.58,
+   "price_ton": 495.39,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 35000,
    "price_usd": 525.0,
-   "price_ton": 745.61,
+   "price_ton": 693.55,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 50000,
    "price_usd": 750.0,
-   "price_ton": 1065.16,
+   "price_ton": 990.78,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 100000,
    "price_usd": 1500.0,
-   "price_ton": 2130.32,
+   "price_ton": 1981.56,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 150000,
    "price_usd": 2250.0,
-   "price_ton": 3195.48,
+   "price_ton": 2972.34,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 500000,
    "price_usd": 7500.0,
-   "price_ton": 10651.6,
+   "price_ton": 9907.8,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 1000000,
    "price_usd": 15000.0,
-   "price_ton": 21303.2,
+   "price_ton": 19815.6,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 5000000,
    "price_usd": 75000.0,
-   "price_ton": 106516.02,
+   "price_ton": 99077.99,
    "usd_per_1000_stars": 15.0
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "stars": 10000000,
    "price_usd": 150000.0,
-   "price_ton": 213032.04,
+   "price_ton": 198155.98,
    "usd_per_1000_stars": 15.0
   }
  ]
