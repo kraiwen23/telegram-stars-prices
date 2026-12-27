@@ -1,7 +1,7 @@
 # Telegram Stars & Premium prices by country
 
 Open dataset of what **Telegram Stars** and **Telegram Premium** actually cost in the App Store of 45 countries,
-converted to US dollars, plus the official **Fragment** price list (USD and TON). Updated weekly. Last update: **2026-12-21**.
+converted to US dollars, plus the official **Fragment** price list (USD and TON). Updated weekly. Last update: **2026-12-28**.
 
 Interactive calculator with today's rates: **[Telegram Stars to USD](https://cryptodcacalc.com/telegram-stars-to-usd/)** ·
 [Telegram Premium price by country](https://cryptodcacalc.com/telegram-premium-price/) · [Stars to TON](https://cryptodcacalc.com/telegram-stars-to-ton/)
@@ -14,28 +14,28 @@ Interactive calculator with today's rates: **[Telegram Stars to USD](https://cry
 | `fragment_stars.csv` | Fragment Stars packs: price in USD and TON |
 | `prices.json` | the same data in one JSON file |
 
-## Cheapest countries for 1,000 Telegram Stars (App Store, 2026-12-21)
+## Cheapest countries for 1,000 Telegram Stars (App Store, 2026-12-28)
 
 | # | country | ≈ USD per 1,000 Stars | note |
 |---|---|---|---|
-| 1 | Turkey | $19.44 |  |
-| 2 | Philippines | $19.95 |  |
+| 1 | Turkey | $19.34 |  |
+| 2 | Philippines | $19.96 |  |
 | 3 | United States | $19.99 |  |
 | 4 | Indonesia | $20.35 |  |
-| 5 | Canada | $20.46 |  |
-| 6 | Switzerland | $20.61 |  |
+| 5 | Canada | $20.55 |  |
+| 6 | Switzerland | $20.74 |  |
 | 7 | Myanmar | $20.99 |  |
-| 8 | Thailand | $21.00 |  |
+| 8 | Thailand | $21.19 |  |
 | 9 | United Arab Emirates | $21.24 |  |
-| 10 | Egypt | $21.63 |  |
+| 10 | Egypt | $21.72 |  |
 
 Most expensive:
 
 | country | ≈ USD per 1,000 Stars |
 |---|---|
-| Colombia | $30.62 |
+| Colombia | $30.90 |
 | Peru | $25.80 |
-| Kazakhstan | $25.39 |
+| Kazakhstan | $25.66 |
 
 For comparison: 1,000 Stars cost **$15.00** on Fragment (paid in TON) and **$19.99** in the US App Store.
 Regional prices differ a lot because Apple sets them per country; the price depends on the country of your Apple ID,
@@ -46,7 +46,7 @@ see [how much Telegram Stars are worth](https://cryptodcacalc.com/telegram-stars
 
 - App Store: public pages `apps.apple.com/<country>/app/telegram-messenger/id686449807` — the "In-App Purchases" list.
   Apple shows only the top purchases per country, so some packs are missing.
-- Exchange rates: [open.er-api.com](https://open.er-api.com) daily rates (Mon, 21 Dec 2026).
+- Exchange rates: [open.er-api.com](https://open.er-api.com) daily rates (Sun, 27 Dec 2026).
 - Fragment: public page [fragment.com/stars/buy](https://fragment.com/stars/buy).
 - Prices include local taxes as shown by Apple. Numbers are informational, not financial advice.
 
